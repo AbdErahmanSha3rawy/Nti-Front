@@ -1,0 +1,98 @@
+:root {
+  --dark: #0f1b33;
+  --gold: #e0a93b;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background-color: #f2f4f9;
+}
+
+/* القائمة الجانبية */
+.sidebar {
+  background-color: var(--dark);
+  min-height: 100vh;
+}
+
+.brand {
+  color: var(--gold);
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.menu-btn {
+  display: block;
+  width: 100%;
+  text-align: right;
+  background: none;
+  border: 0;
+  border-radius: 10px;
+  color: #b8c2d9;
+  padding: 8px 14px;
+}
+
+.menu-btn i { margin-left: 8px; }
+.menu-btn:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+.menu-btn.active { background: var(--gold); color: var(--dark); font-weight: 600; }
+
+/* البانر */
+.hero {
+  background: linear-gradient(120deg, #0f1b33, #2a4a8a);
+  color: #fff;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.hero h1 { color: var(--gold); font-weight: 800; margin: 0; }
+
+/* كروت الأرقام */
+.stat {
+  color: #fff;
+  border-radius: 18px;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.stat:hover { transform: translateY(-5px); }
+.stat i { font-size: 2rem; opacity: 0.8; }
+.stat h2 { font-weight: 800; margin: 5px 0 0; }
+.stat p { margin: 0; }
+
+.blue   { background: linear-gradient(135deg, #2563eb, #60a5fa); }
+.green  { background: linear-gradient(135deg, #059669, #34d399); }
+.orange { background: linear-gradient(135deg, #ea580c, #fbbf24); }
+.purple { background: linear-gradient(135deg, #7c3aed, #c084fc); }
+
+/* الكروت والجداول */
+.card {
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(15, 27, 51, 0.08);
+  overflow: hidden;
+}
+
+th, td { white-space: nowrap; }
+
+/* كارت الوحدة */
+.unit-card { transition: transform 0.2s; }
+.unit-card:hover { transform: translateY(-5px); }
+
+.unit-top {
+  height: 120px;
+  background: linear-gradient(135deg, #1e3a6e, #4f7cc9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.unit-top i { font-size: 4rem; color: rgba(255, 255, 255, 0.6); }
+.unit-top .badge { position: absolute; top: 12px; right: 12px; }
+
+/* على الموبايل */
+@media (max-width: 767px) {
+  .sidebar { min-height: auto; }
+  .menu-btn { display: inline-block; width: auto; }
+}
